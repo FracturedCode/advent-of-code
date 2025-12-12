@@ -16,7 +16,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "advent-of-code-data", specifier = ">=2.1.0" },
-    { name = "aocd-example-parser", specifier = ">=2025.12.9" },
+    { name = "aocd-example-parser", specifier = "==2025.12.11" },
     { name = "py-linq", specifier = "==1.4.0" },
     { name = "python-stopwatch2", specifier = "==1.1.1" },
 ]
@@ -39,11 +39,11 @@ wheels = [
 
 [[package]]
 name = "aocd-example-parser"
-version = "2025.12.9"
+version = "2025.12.11"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3e/55/162457309cdbd417a4f98546047bb26dc46ec65ac9e337b94833b1847f9a/aocd_example_parser-2025.12.9.tar.gz", hash = "sha256:280bc0bcf599e1c10c1b9f4d657eae27d14e4c1af8c928cc00d83d42156af438", size = 14778, upload-time = "2025-12-09T08:22:29.579Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/ea/f67f4360b9e911e2fc3360aa2e8fb1bd430ab024ef5851b0542b8c6bb2bf/aocd_example_parser-2025.12.11.tar.gz", hash = "sha256:473c68d31a43a171e68d7d51a4de3a55936d6e45529d46fb58574e15beb385ac", size = 14776, upload-time = "2025-12-11T07:27:30.829Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4f/12/3f6541cb951b7884c9ccdca4702f3ec2372ff9b0312583b2e34c216a92ee/aocd_example_parser-2025.12.9-py3-none-any.whl", hash = "sha256:3c8275aa586353b31f42090decd61c5232bb393b4f0216d89fcfa6b25eb8d2dc", size = 13188, upload-time = "2025-12-09T08:22:28.465Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/9b/d65785ce96052b941e221245dcfe4760fc698b246708c97c6163f898a2c3/aocd_example_parser-2025.12.11-py3-none-any.whl", hash = "sha256:c7c7eb4f85052ea2da60626768c69ac3569aebf68c093ddc96801b8e977307ed", size = 13210, upload-time = "2025-12-11T07:27:29.674Z" },
 ]
 
 [[package]]

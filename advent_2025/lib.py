@@ -21,8 +21,10 @@ def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve):
         expected_answer = example.answer_a if a_or_b == "a" else example.answer_b
         if check_answer != expected_answer:
             check_failed = True
-            print(f"\n\nCheck failed. Expected: {expected_answer} Actual: {check_answer}")
-            print(f"Example used: {pprint.pformat(example)} \n\n")
+            print(f"Check failed. Expected: {expected_answer} Actual: {check_answer}")
+            print(f"Example used: {pprint.pformat(example)}")
+        else:
+            print("Check passed.")
 
     sw = Stopwatch()
     answer = str(solve(puzzle.input_data))
