@@ -8,4 +8,6 @@ dependencies = [
     "aocd-example-parser==2026.12.4",
     "py-linq>=1.4.0",
     "python-stopwatch2==1.1.1",
+    "sqlite-utils>=4.2.2",
+    "GitPython>=3.2.1"
 ]
