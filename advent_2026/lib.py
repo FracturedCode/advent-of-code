@@ -49,7 +49,8 @@ def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve):
         # we put time sensitive pieces inside the try block even if it means repetition and lint warnings
         # in order to avoid perf sensitivities that may exist
         sw = Stopwatch()
-        attempt.answer = str(solve(puzzle.input_data))
+        answer = solve(puzzle.input_data)
+        attempt.answer = str(answer) if answer is not None else None
         sw.stop()
         attempt.completed_at = datetime.now(timezone.utc)
     except Exception as e:
