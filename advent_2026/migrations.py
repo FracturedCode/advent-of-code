@@ -18,3 +18,9 @@ def create_attempt_table(db: Database):
             is_correct INTEGER
         );
     """)
+
+@migrations()
+def attempt_add_begin_at(db: Database):
+    db.execute("""
+        ALTER TABLE attempt ADD begin_at TEXT;
+    """)
