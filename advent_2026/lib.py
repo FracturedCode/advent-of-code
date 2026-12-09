@@ -35,9 +35,8 @@ def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve):
             print(e)
             save(attempt)
             return
-        check_answer = str(check_answer)
         expected_answer = example.answer_a if a_or_b == "a" else example.answer_b
-        if check_answer != expected_answer:
+        if expected_answer is not None and str(check_answer) != expected_answer:
             check_failed = True
             print(f"Check failed. Expected: {expected_answer} Actual: {check_answer}")
             print(f"Example used: {pformat(example)}")
@@ -90,3 +89,12 @@ class Attempt:
     check_failed: bool | None = None
     is_correct: bool | None = None
     begin_at: datetime | None = None
+
+class Point(NamedTuple):
+    x: int = 0
+    y: int = 0
+    z: int = 0
+
+    @staticmethod
+    def from_str(s: str) -> Point:
+        return Point(*[int(x) for x in s.split(",")])

@@ -5,7 +5,7 @@ description = "adventofcode.com 2026"
 requires-python = ">=3.15"
 dependencies = [
     "advent-of-code-data>=2.2.1",
-    "aocd-example-parser==2026.12.4",
+    "aocd-example-parser==2026.12.8",
     "py-linq>=1.4.0",
     "python-stopwatch2==1.1.1",
     "sqlite-utils>=4.2.2",
