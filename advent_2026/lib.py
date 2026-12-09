@@ -20,7 +20,7 @@ def save(attempt: Attempt):
     db["attempt"].insert(row)
     pprint(attempt)
 
-def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve):
+def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve, submit: bool=True):
     puzzle = Puzzle(year=year, day=day)
     attempt = Attempt(puzzle.user.id, year, day, a_or_b, begin_at=datetime.now(timezone.utc))
 
@@ -67,7 +67,7 @@ def check_and_submit(day: int, a_or_b: Literal["a", "b"], solve):
             attempt.is_correct = attempt.answer == expected_answer
             if not attempt.is_correct:
                 print(f"Your current solution is incorrect! Expected: {expected_answer} Actual: {attempt.answer}")
-        else:
+        elif submit:
             # This assumes there are no concurrent submissions to the aoc part.
             aocd.submit(attempt.answer, day=day, year=year, part=a_or_b)
             attempt.is_correct = puzzle.answered(a_or_b)
