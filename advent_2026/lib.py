@@ -5,7 +5,9 @@ from aocd.models import Puzzle
 from sqlite_utils import Database
 from datetime import datetime, timezone
 from pprint import pprint, pformat
-import aocd, migrations, git, os
+import aocd, migrations, git, os, dotenv
+
+dotenv.load_dotenv()
 
 year = 2026
 custom_example_invocations = {}
